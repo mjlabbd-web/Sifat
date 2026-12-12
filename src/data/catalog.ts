@@ -1,17 +1,19 @@
 import { CategoryItem, OrderRecord, Product } from '../types/store';
 
-export const STORE_WHATSAPP_PHONE = '8801610283085';
-export const STORE_WHATSAPP_DISPLAY = '01610283085';
+export const STORE_WHATSAPP_PHONE = '8801717169664';
+export const STORE_WHATSAPP_DISPLAY = '+880 1717-169664';
 
 export function getWhatsAppUrl(product?: Product | null): string {
   const text = product
-    ? `Hello Sifat Motor, I want to buy "${product.name}" (৳ ${product.price.toLocaleString('en-US')}, SKU: ${product.sku}). Please share details.`
-    : 'Hello Sifat Motor, I want to inquire about motor parts.';
+    ? `Hello SS AutoSolution, I want to buy "${product.name}" (৳ ${product.price.toLocaleString('en-US')}, SKU: ${product.sku}). Please share details.`
+    : 'Hello SS AutoSolution, I want to inquire about motor parts.';
   return `https://wa.me/${STORE_WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
 }
 
 export const ASSETS = {
-  heroBanner: '/assets/aistudio/file_00000000d6348211a62dea1c1511b8bc_5395419c.png',
+  heroBanner: '/src/assets/images/ss_autosolution_hero_banner_1797058159641.jpg',
+  heroBikeCar: '/src/assets/images/hero_bike_and_car_studio_1797058945008.jpg',
+  userPortrait: '/assets/aistudio/file_0000000085dc82118124a470aa650525_37e032df.png',
   helmet: '/src/assets/images/product_full_face_helmet_1797052835443.jpg',
   mobileHolder: '/src/assets/images/product_mobile_holder_1797052834376.jpg',
   chainSprocket: '/src/assets/images/product_chain_sprocket_1797052834037.jpg',
@@ -27,13 +29,6 @@ export const CATEGORIES: CategoryItem[] = [
     countLabel: '15+ Products',
     visualType: 'image',
     image: ASSETS.helmet,
-  },
-  {
-    id: 'mobile',
-    name: 'Mobile',
-    countLabel: '13+ Products',
-    visualType: 'image',
-    image: ASSETS.mobileHolder,
   },
   {
     id: 'bike-car-parts',
@@ -74,7 +69,7 @@ export const PRODUCTS: Product[] = [
     image: ASSETS.helmet,
     featured: true,
     sku: 'SM-HLM-001',
-    brand: 'Sifat Racing Pro',
+    brand: 'SS Racing Pro',
     inStock: true,
     compatibility: 'Universal Rider Fit (M / L / XL)',
     description:
@@ -120,7 +115,7 @@ export const PRODUCTS: Product[] = [
     image: ASSETS.chainSprocket,
     featured: true,
     sku: 'SM-PRT-003',
-    brand: 'Sifat OEM Spec',
+    brand: 'SS OEM Spec',
     inStock: true,
     compatibility: '150cc–165cc Commuter & Sport Motorcycles',
     description:
@@ -254,7 +249,7 @@ export const PRODUCTS: Product[] = [
     reviews: 54,
     image: ASSETS.helmet,
     sku: 'SM-HLM-009',
-    brand: 'Sifat Track',
+    brand: 'SS Track',
     inStock: true,
     compatibility: 'Sizes M, L, XL',
     description:
@@ -298,7 +293,7 @@ export const PRODUCTS: Product[] = [
     reviews: 39,
     image: ASSETS.chainSprocket,
     sku: 'SM-ACC-011',
-    brand: 'Sifat Drive',
+    brand: 'SS Drive',
     inStock: true,
     compatibility: '428 Pitch Standard Motorcycles',
     description:
@@ -320,7 +315,7 @@ export const PRODUCTS: Product[] = [
     reviews: 68,
     visualFallback: 'tools-svg',
     sku: 'SM-TLS-012',
-    brand: 'Sifat Workshop',
+    brand: 'SS Workshop',
     inStock: true,
     compatibility: 'Universal Motorcycle & Car Maintenance',
     description:

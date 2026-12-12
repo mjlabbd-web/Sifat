@@ -27,9 +27,9 @@ import { DEMO_ORDERS, PRODUCTS } from './data/catalog';
 import { CartItem, CategorySlug, NavPage, OrderRecord, Product } from './types/store';
 
 const STORAGE_KEYS = {
-  cart: 'sifat_motor_cart_v1',
-  wishlist: 'sifat_motor_wishlist_v1',
-  orders: 'sifat_motor_orders_v1',
+  cart: 'ss_autosolution_cart_v1',
+  wishlist: 'ss_autosolution_wishlist_v1',
+  orders: 'ss_autosolution_orders_v1',
 };
 
 export default function App() {
@@ -263,7 +263,7 @@ export default function App() {
   };
 
   const handleSocialClick = (platform: string) => {
-    showToast(`Sifat Motor ${platform} channel selected`);
+    showToast(`SS AutoSolution ${platform} channel selected`);
   };
 
   return (

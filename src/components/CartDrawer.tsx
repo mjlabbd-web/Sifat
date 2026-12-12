@@ -9,6 +9,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import { STORE_WHATSAPP_DISPLAY } from '../data/catalog';
 import { CartItem, OrderRecord } from '../types/store';
 import { CategoryOilBottleIcon, CategorySprocketIcon, CategoryToolsIcon } from './BrandIcons';
 
@@ -177,7 +178,7 @@ export function CartDrawer({
                   required
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="e.g. 01610283085"
+                  placeholder={`e.g. ${STORE_WHATSAPP_DISPLAY}`}
                   className="w-full px-3.5 py-2.5 text-sm border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#E60012]"
                 />
               </div>

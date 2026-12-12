@@ -36,8 +36,8 @@ export function CategorySection({ onSelectCategory, onViewAll }: CategorySection
         </button>
       </div>
 
-      {/* 6 Category Cards matching screenshot on both desktop & mobile */}
-      <div className="grid grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-4">
+      {/* 5 Category Cards */}
+      <div className="grid grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-4">
         {CATEGORIES.map((cat) => (
           <button
             key={cat.id}

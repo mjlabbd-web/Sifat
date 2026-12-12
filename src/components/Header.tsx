@@ -15,8 +15,8 @@ import {
 import { CATEGORIES } from '../data/catalog';
 import { CategorySlug, NavPage } from '../types/store';
 import {
+  BrandLogo,
   FacebookIcon,
-  SifatMotorLogo,
   TikTokIcon,
   YouTubeIcon,
 } from './BrandIcons';
@@ -109,7 +109,7 @@ export function Header({
             <button
               type="button"
               onClick={() => onSocialClick('Facebook')}
-              aria-label="Follow Sifat Motor on Facebook"
+              aria-label="Follow SS AutoSolution on Facebook"
               className="w-5 h-5 rounded-full bg-white text-[#111111] flex items-center justify-center hover:bg-[#E60012] hover:text-white transition-colors cursor-pointer"
             >
               <FacebookIcon className="w-3 h-3" />
@@ -117,7 +117,7 @@ export function Header({
             <button
               type="button"
               onClick={() => onSocialClick('YouTube')}
-              aria-label="Follow Sifat Motor on YouTube"
+              aria-label="Follow SS AutoSolution on YouTube"
               className="w-5 h-5 rounded-full bg-white text-[#111111] flex items-center justify-center hover:bg-[#E60012] hover:text-white transition-colors cursor-pointer"
             >
               <YouTubeIcon className="w-3 h-3" />
@@ -125,7 +125,7 @@ export function Header({
             <button
               type="button"
               onClick={() => onSocialClick('TikTok')}
-              aria-label="Follow Sifat Motor on TikTok"
+              aria-label="Follow SS AutoSolution on TikTok"
               className="w-5 h-5 rounded-full bg-white text-[#111111] flex items-center justify-center hover:bg-[#E60012] hover:text-white transition-colors cursor-pointer"
             >
               <TikTokIcon className="w-3 h-3" />
@@ -137,7 +137,7 @@ export function Header({
       {/* 2. Main Header (Logo + Search + Account / Wishlist / Cart) */}
       <div className="bg-white">
         <div className="max-w-[1280px] mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4">
-          {/* Left: Back Icon (on sub-pages) + Sifat Motor Logo */}
+          {/* Left: Back Icon (on sub-pages) + SS AutoSolution Logo */}
           <div className="flex items-center gap-2 shrink-0">
             {activePage !== 'home' && (
               <button
@@ -155,9 +155,9 @@ export function Header({
               type="button"
               onClick={() => onNavigate('home')}
               className="text-left focus-visible:outline-2 focus-visible:outline-[#E60012] rounded-lg cursor-pointer shrink-0"
-              aria-label="Sifat Motor Home"
+              aria-label="SS AutoSolution Home"
             >
-              <SifatMotorLogo variant="light" />
+              <BrandLogo variant="light" />
             </button>
           </div>
 

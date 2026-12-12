@@ -27,14 +27,14 @@ export function AboutUsView({ onNavigate }: { onNavigate: (p: NavPage) => void }
           <div className="flex items-center gap-2">
             <RacingSlashAccent className="w-6 h-5" />
             <h1 className="text-2xl sm:text-3xl font-extrabold text-[#111111]">
-              About <span className="text-[#E60012]">Sifat Motor</span>
+              About <span className="text-[#E60012]">SS AutoSolution</span>
             </h1>
           </div>
           <p className="text-base font-bold text-[#111111]">
             Drive Better. Go Further — Your Trusted Motor Parts Store Across Bangladesh.
           </p>
           <p className="text-sm text-neutral-700 leading-relaxed">
-            Founded for passionate riders and everyday commuters alike, Sifat Motor supplies 100%
+            Founded for passionate riders and everyday commuters alike, SS AutoSolution supplies 100%
             genuine motorcycle helmets, synthetic engine oils (Yamalube, HIPRO MX5, Motul, NIPRO),
             CNC accessories, sprockets, and workshop equipment with doorstep delivery across all 64
             districts of Bangladesh.
@@ -71,7 +71,7 @@ export function AboutUsView({ onNavigate }: { onNavigate: (p: NavPage) => void }
           <div className="rounded-[12px] overflow-hidden border border-[#E5E5E5] bg-[#F5F5F5]">
             <img
               src={ASSETS.heroBanner}
-              alt="Sifat Motor Founder and Genuine Parts Collection"
+              alt="SS AutoSolution Motorcycle and Genuine Parts Collection"
               referrerPolicy="no-referrer"
               className="w-full h-64 sm:h-72 object-cover object-right"
             />
@@ -107,7 +107,7 @@ export function ContactUsView() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div className="lg:col-span-5 space-y-4">
           <div className="bg-white border border-[#E5E5E5] rounded-[12px] p-5 space-y-4">
-            <h2 className="text-lg font-extrabold text-[#111111]">Sifat Motor Support Desk</h2>
+            <h2 className="text-lg font-extrabold text-[#111111]">SS AutoSolution Support Desk</h2>
             <div className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-[#E60012] shrink-0 mt-0.5" />
               <div>
@@ -130,7 +130,7 @@ export function ContactUsView() {
               <Mail className="w-5 h-5 text-[#E60012] shrink-0 mt-0.5" />
               <div>
                 <p className="text-sm font-bold text-[#111111]">Email Support</p>
-                <p className="text-xs text-neutral-600 mt-0.5">support@sifatmotor.demo</p>
+                <p className="text-xs text-neutral-600 mt-0.5">support@ssautosolution.demo</p>
               </div>
             </div>
             <div className="flex items-start gap-3">
@@ -161,7 +161,7 @@ export function ContactUsView() {
             <div className="bg-emerald-50 border border-emerald-200 rounded-[12px] p-5 text-center space-y-2">
               <CheckCircle2 className="w-8 h-8 text-emerald-600 mx-auto" />
               <p className="text-sm font-bold text-[#111111]">
-                Demo inquiry received by Sifat Motor Support
+                Demo inquiry received by SS AutoSolution Support
               </p>
               <p className="text-xs text-neutral-600">
                 Thank you for reaching out. A parts specialist will assist with your bike model.
@@ -195,7 +195,7 @@ export function ContactUsView() {
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="01610283085"
+                    placeholder={STORE_WHATSAPP_DISPLAY}
                     className="w-full px-3.5 py-2.5 text-sm border border-[#E5E5E5] rounded-lg focus:outline-none focus:border-[#E60012]"
                   />
                 </div>

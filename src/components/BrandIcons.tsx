@@ -1,78 +1,63 @@
 import React from 'react';
 
-export function SifatMotorLogo({
+export function BrandLogo({
   variant = 'light',
   className = '',
 }: {
   variant?: 'light' | 'dark';
   className?: string;
 }) {
-  const sifatTextColor = variant === 'dark' ? 'text-white' : 'text-[#111111]';
+  const primaryTextColor = variant === 'dark' ? 'text-white' : 'text-[#111111]';
   const bikeBodyColor = variant === 'dark' ? '#FFFFFF' : '#111111';
   const taglineColor = variant === 'dark' ? 'text-neutral-200' : 'text-[#111111]';
 
   return (
-    <div className={`inline-flex items-center gap-2.5 select-none ${className}`}>
-      {/* Custom sleek sport motorcycle silhouette matching screenshot */}
+    <div className={`inline-flex items-center gap-2 select-none ${className}`}>
+      {/* Custom sleek sport motorcycle silhouette */}
       <svg
         viewBox="0 0 110 58"
-        className="w-16 h-9 sm:w-20 sm:h-11 shrink-0"
+        className="w-14 h-8 sm:w-16 sm:h-10 shrink-0"
         aria-hidden="true"
       >
-        {/* Red aerodynamic speed swoosh behind bike */}
         <path
           d="M6 34 C24 14, 52 10, 88 22 C66 20, 42 23, 18 39 Z"
           fill="#E60012"
         />
-        <path
-          d="M2 41 L24 38 L16 43 Z"
-          fill="#E60012"
-        />
-        {/* Rear & Front Wheels */}
+        <path d="M2 41 L24 38 L16 43 Z" fill="#E60012" />
         <circle cx="24" cy="42" r="10.5" fill="none" stroke={bikeBodyColor} strokeWidth="3.2" />
         <circle cx="24" cy="42" r="4.5" fill="none" stroke="#E60012" strokeWidth="1.8" />
         <circle cx="85" cy="42" r="10.5" fill="none" stroke={bikeBodyColor} strokeWidth="3.2" />
         <circle cx="85" cy="42" r="4.5" fill="none" stroke="#E60012" strokeWidth="1.8" />
-        {/* Sportbike Fairing, Tank & Tail */}
         <path
           d="M17 26 L36 27 L48 18 L66 17 L79 25 L85 40 L78 40 L72 29 L55 36 L34 36 L25 41 L21 38 L29 31 Z"
           fill={bikeBodyColor}
         />
-        {/* Red Fairing Accent & Windshield */}
-        <path
-          d="M47 19 L65 18 L73 25 L57 26 Z"
-          fill="#E60012"
-        />
-        <path
-          d="M63 16 L71 10 L76 19 Z"
-          fill={bikeBodyColor}
-        />
-        {/* Exhaust & Engine Detail */}
-        <path
-          d="M36 37 L53 37 L49 42 L34 41 Z"
-          fill="#E60012"
-        />
+        <path d="M47 19 L65 18 L73 25 L57 26 Z" fill="#E60012" />
+        <path d="M63 16 L71 10 L76 19 Z" fill={bikeBodyColor} />
+        <path d="M36 37 L53 37 L49 42 L34 41 Z" fill="#E60012" />
       </svg>
 
       {/* Brand Wordmark + Tagline */}
       <div className="flex flex-col leading-none">
-        <div className="flex items-baseline gap-1 font-display italic font-extrabold tracking-tight text-2xl sm:text-[28px]">
-          <span className={sifatTextColor}>Sifat</span>
-          <span className="text-[#E60012]">Motor</span>
+        <div className="flex items-baseline gap-1 font-display italic font-extrabold tracking-tight text-xl sm:text-[26px] whitespace-nowrap">
+          <span className={primaryTextColor}>SS</span>
+          <span className="text-[#E60012]">AutoSolution</span>
         </div>
         <div className="flex items-center gap-1.5 mt-0.5">
-          <span className="h-[1.5px] w-3.5 bg-[#E60012] shrink-0" />
+          <span className="h-[1.5px] w-3 bg-[#E60012] shrink-0" />
           <span
-            className={`text-[9.5px] sm:text-[10.5px] italic font-semibold tracking-tight whitespace-nowrap ${taglineColor}`}
+            className={`text-[9px] sm:text-[10px] italic font-semibold tracking-tight whitespace-nowrap ${taglineColor}`}
           >
             Drive Better. Go Further
           </span>
-          <span className="h-[1.5px] w-3.5 bg-[#E60012] shrink-0" />
+          <span className="h-[1.5px] w-3 bg-[#E60012] shrink-0" />
         </div>
       </div>
     </div>
   );
 }
+
+export const SifatMotorLogo = BrandLogo;
 
 export function RacingSlashAccent({ className = 'w-6 h-5' }: { className?: string }) {
   return (

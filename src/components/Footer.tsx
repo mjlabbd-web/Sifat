@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { ChevronRight, Heart, Send } from 'lucide-react';
-import { getWhatsAppUrl } from '../data/catalog';
+import { STORE_WHATSAPP_DISPLAY, getWhatsAppUrl } from '../data/catalog';
 import { NavPage } from '../types/store';
 import {
+  BrandLogo,
   FacebookIcon,
-  SifatMotorLogo,
   TikTokIcon,
   WhatsAppIcon,
   YouTubeIcon,
@@ -52,9 +52,9 @@ export function Footer({ onNavigate, onSocialClick }: FooterProps) {
               type="button"
               onClick={() => onNavigate('home')}
               className="text-left cursor-pointer"
-              aria-label="Sifat Motor Home"
+              aria-label="SS AutoSolution Home"
             >
-              <SifatMotorLogo variant="dark" />
+              <BrandLogo variant="dark" />
             </button>
           </div>
 
@@ -107,7 +107,7 @@ export function Footer({ onNavigate, onSocialClick }: FooterProps) {
                 href={getWhatsAppUrl(null)}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="WhatsApp (01610283085)"
+                aria-label={`WhatsApp (${STORE_WHATSAPP_DISPLAY})`}
                 className="w-8 h-8 rounded-full bg-white text-[#111111] hover:bg-[#25D366] hover:text-white flex items-center justify-center transition-colors"
               >
                 <WhatsAppIcon className="w-4 h-4" />
@@ -140,7 +140,7 @@ export function Footer({ onNavigate, onSocialClick }: FooterProps) {
             </form>
             {subscribedEmail && (
               <p className="mt-2 text-xs text-emerald-400">
-                Subscribed {subscribedEmail} to Sifat Motor demo updates.
+                Subscribed {subscribedEmail} to SS AutoSolution demo updates.
               </p>
             )}
           </div>
@@ -149,7 +149,7 @@ export function Footer({ onNavigate, onSocialClick }: FooterProps) {
 
       <div className="relative z-10 border-t border-white/10 bg-[#0B0B0B]">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-neutral-300">
-          <p>© 2025 Sifat Motor. All Rights Reserved.</p>
+          <p>© 2025 SS AutoSolution. All Rights Reserved.</p>
           <p className="inline-flex items-center gap-1.5">
             <span>Designed with</span>
             <Heart className="w-3.5 h-3.5 fill-[#E60012] text-[#E60012]" aria-label="love" />
