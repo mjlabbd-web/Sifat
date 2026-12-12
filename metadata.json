@@ -1,0 +1,6 @@
+{
+  "name": "Sifat Motor",
+  "description": "Sifat Motor — Your Trusted Motor Parts Store. Drive Better. Go Further. Shop genuine helmets, engine oils, mobile holders, bike & car parts, and tools across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
